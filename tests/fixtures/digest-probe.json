@@ -1,0 +1,2 @@
+{ "schemaVersion": 1, "hostApi": { "min": "1.0.0", "max": "1.0.0" }, "id": "local.digest-probe", "version": "1.0.0", "capabilities": [], "exclusive": [], "settings": { "enabled": { "type": "boolean", "default": true } } }
+ 

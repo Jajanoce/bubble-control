@@ -1,0 +1,1 @@
+{ "schemaVersion": 1, "hostApi": { "min": "1.0.0", "max": "1.0.0" }, "id": "local.other", "version": "1.1.0", "capabilities": ["bubble.visibility"], "exclusive": [], "settings": { "enabled": { "type": "boolean", "default": true } } }
