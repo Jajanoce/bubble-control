@@ -1,3 +1,7 @@
+## About this repository
+
+This repository is the independent home of the Bubble Control example packages. The packages are declarative only: the behaviour they configure — chat bubble projection, bubble suppression and the Mods administration UI — lives in the Utsuwa Modded platform, which provides the `bubble.visibility` capability these manifests claim. Validation against the Mod Host has **not** been done in or for this repository, and nothing here is bundled, preinstalled or distributed. The manifest ids (`local.bubble-control`) and versions (`1.0.0`, `1.1.0`) are unchanged from the import.
+
 # Bubble Control example packages
 
 These two declarative JSON packages are repository examples and test fixtures. They are not bundled, preinstalled, or distributed with Utsuwa.
