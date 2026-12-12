@@ -16,3 +16,7 @@ Both files preserve the bytes defined by the Mod Host functional validation fixt
 In an isolated Utsuwa desktop profile, opt in to Mods administration under **Settings → Developer**, then open **Settings → Mods**. Import `1.0.0/mod.json` using its full local path. Inspect and explicitly approve the package, then activate it separately. Use `1.1.0/mod.json` to test an update and the installed mod's **Rollback** action to return to `1.0.0`. Rollback does not necessarily leave the restored package active; check its displayed state. Uninstall preserves local settings; purge is a separate action.
 
 The `mode` setting starts at `observe`. `observe` and `show-normal` leave the native bubble alone. `hide-when-present` suppresses a bubble the native UI would otherwise display; the mod does not generate content or change the app's display or provider settings.
+
+### Validating the packages
+
+`sh tests/package-validate.sh` checks the two manifests structurally. It needs `sh`, `sha256sum` (coreutils) and `python3` on `PATH`, and it can be run from any working directory because it moves to the repository root itself. It compares the manifest bytes with `SHA256SUMS` and checks each manifest's shape, stopping at the first failure with a non-zero exit status. It is not a functional test: it never installs, approves, activates, suppresses a bubble or rolls back anything. The manual procedure is in [docs/INSTALL-AND-MANUAL-TEST.md](docs/INSTALL-AND-MANUAL-TEST.md).
