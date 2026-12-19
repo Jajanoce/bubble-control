@@ -1,4 +1,4 @@
-# Bubble Control (`local.bubble-control`)
+# Bubble Control
 
 Bubble Control is a small declarative mod for **Modora** on Linux. It controls
 whether Modora shows the speech bubble with the companion's reply next to her 3D
