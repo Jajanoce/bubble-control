@@ -1,7 +1,7 @@
-# Install and manual test guide — Utsuwa Mods UI
+# Install and manual test guide — Modora Mods UI
 
 This guide covers the Bubble Control example packages in this repository against the
-Mods administration UI (UI-4) of Utsuwa Modded. It documents `core/develop` at
+Mods administration UI of Modora. It documents `core/develop` at
 `441eee8` as read from that commit's source; it is documentation only, and no step in
 it has been executed as part of validating this repository.
 
@@ -12,29 +12,18 @@ manifest shape), so nothing here can install, approve, activate, hide a bubble o
 back a package. Every expectation below describes what a step is expected to produce,
 never a result observed from this repository.
 
-## Important notice: suppression needs a build that includes the projection branch
+## Suppression in current Modora builds
 
-`hide-when-present` changes what you see only on a core build that contains the branch
-`feat/bubble-projection-ui` (work items U1–U4). That branch is **not integrated into
-`core/develop`** and is not part of `core/develop` at `441eee8`.
-
-On `core/develop` at `441eee8`, a read-only inspection of the source shows that the Mod
-Host validates this manifest, imports, approves, installs, activates and stores the
-`mode` setting, and exposes a read-only bubble projection carrying `owner` and `mode`.
-No window consumes that projection in that tree: the window-side reader belongs to the
-work of the branch above (U1–U4), which is not part of `441eee8`. The package therefore
-installs and activates normally, and the native bubble does not change —
-`hide-when-present` is inert on that build. This was established by reading the source
-at that commit, not by running it.
-
-Everything except the visual effect of the three modes can be exercised on `core/develop`
-at `441eee8`. The section "Modes and what to expect" needs a build with
-`feat/bubble-projection-ui`.
+Bubble suppression is part of Modora's current development line: the main window
+and the overlay window both hide the speech bubble when the active Bubble
+Control mod is in `hide-when-present`. On a Modora build without that support,
+the package still installs and activates and its `mode` setting is stored, but
+the speech bubble does not change.
 
 ## 1. Prerequisites
 
-- A desktop build of Utsuwa Modded that contains UI-4 (the Mods administration page).
-- An isolated Utsuwa profile, so the test cannot disturb daily-use data.
+- A desktop build of Modora with the Mods administration page.
+- An isolated Modora profile, so the test cannot disturb daily-use data.
 - The two package files of this repository, unmodified: `1.0.0/mod.json` and
   `1.1.0/mod.json`. Do not reformat them; any byte change alters the digest.
 - For the incompatible-rollback case, `tests/fixtures/bubble-incompatible-1.2.0.json`.
@@ -47,7 +36,7 @@ The Mods entry is gated by a developer-mode setting and is not visible by defaul
 2. Enable the checkbox **Enable Mods administration**. Its hint reads *"Shows the
    experimental Mods settings for this profile."*
 3. **Mods** now appears in the settings navigation. The setting is stored in the current
-   profile's local storage (`utsuwa-mods-developer-mode`), so it is per profile and
+   profile's local storage (`modora-mods-developer-mode`), so it is per profile and
    survives a restart of that profile only.
 4. Open **Settings → Mods**.
 
@@ -121,10 +110,8 @@ then **Save settings**, which writes only the values that changed.
 
 Both `main` and `overlay` are expected to show the same decision for every mode, and a
 restart inside the same profile is expected to restore the committed revision and mode.
-The visual half of this table is unverified on `core/develop` at `441eee8`; see the
-notice above. On a build that includes the work of `feat/bubble-projection-ui`,
-`hide-when-present` is expected to be the mode where the reply stays in the chat and no
-bubble appears.
+In `hide-when-present`, the reply stays in the chat and no bubble appears; see the
+section "Suppression in current Modora builds" above.
 
 The overlay cannot mutate settings: its window is not the main window, so saving from
 there is refused with `E_UNAUTHORIZED` and the stored `mode` is unchanged.

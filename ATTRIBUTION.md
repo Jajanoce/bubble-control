@@ -3,7 +3,7 @@
 ## Licence
 
 This repository is licensed under the GNU Affero General Public License, version 3
-or later (AGPL-3.0-or-later), the same licence as the Utsuwa Modded platform it was
+or later (AGPL-3.0-or-later), the same licence as the Modora platform it was
 extracted from. The full licence text is in [`LICENSE`](LICENSE).
 
 No copyright holder line is asserted here beyond what `LICENSE` and the origin
@@ -12,7 +12,7 @@ rights holder.
 
 ## What this repository contains
 
-The contents are declarative example packages for the Utsuwa Mod Host:
+The contents are declarative example packages for the Modora Mod Host:
 
 - `1.0.0/mod.json` and `1.1.0/mod.json` — JSON manifests that declare a mod id,
   version, host API range, capabilities, an exclusive UI claim and one settings
@@ -26,7 +26,7 @@ third-party code is vendored, copied or linked here.
 
 ## Platform notices
 
-The Utsuwa Modded platform repository ships a `THIRD_PARTY_NOTICES.md` that records
+The Modora platform repository ships a `THIRD_PARTY_NOTICES.md` that records
 the third-party components used by the platform's own user interface and tooling.
 That file describes platform code, not these packages, and it is deliberately not
 part of this repository.

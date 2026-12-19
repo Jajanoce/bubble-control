@@ -6,7 +6,7 @@
 #   2. each manifest has the shape this package is supposed to declare.
 #
 # What it cannot check is anything about behaviour: installing, approving,
-# activating, suppressing a bubble or rolling back all require the Utsuwa Mod
+# activating, suppressing a bubble or rolling back all require the Modora Mod
 # Host, and none of that has been validated from this repository.
 #
 # Usage: sh tests/package-validate.sh
