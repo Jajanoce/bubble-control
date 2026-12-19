@@ -1,9 +1,9 @@
 # Install and manual test guide — Modora Mods UI
 
 This guide covers the Bubble Control example packages in this repository against the
-Mods administration UI of Modora. It documents `core/develop` at
-`441eee8` as read from that commit's source; it is documentation only, and no step in
-it has been executed as part of validating this repository.
+Mods administration UI of the Modora desktop app for Linux. It describes the
+Mods administration UI as implemented in Modora; it is documentation only, and no step
+in it has been executed as part of validating this repository.
 
 **Status of the validation.** The manual test is run by the owner, with a local
 provider, on 2026-12-16. This repository has no functional tests:
@@ -56,7 +56,7 @@ manage mods."* — elsewhere, while the projection read is available to any wind
 1. In **Settings → Mods**, click **Import package**. The panel **Import local package**
    opens with the hint *"Enter the local path to a JSON package."*
 2. Enter the **full path of the manifest file**, not its directory:
-   `<path-to>/mods/bubble-control/1.0.0/mod.json`.
+   `<path-to>/bubble-control/1.0.0/mod.json`.
    Directories are not supported: the host opens the path as a single regular file and
    refuses anything else with `E_SCHEMA` (*"The package or settings are invalid."*).
    Symlinks are refused the same way (source-level; not run).
@@ -84,7 +84,7 @@ the `Approval` row of an imported package therefore reads `local`. Consequences:
 
 ### Error messages used in this guide
 
-Displayed text quoted from `messages/en.json` at `441eee8`; the codes are the ones the
+Displayed text quoted from Modora's English messages (`messages/en.json`); the codes are the ones the
 host returns and the UI maps to those messages.
 
 | Code | Displayed message |
