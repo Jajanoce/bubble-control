@@ -62,6 +62,22 @@ stopping at the first failure with a non-zero exit status. It is not a
 functional test: it never installs, approves, activates, hides a bubble or rolls
 back anything.
 
+## Contributing & Feedback
+
+Contributions, bug reports, and ideas are welcome!
+
+- Read the [Contributing Guide](CONTRIBUTING.md) to learn how to report problems,
+  suggest improvements, and open a pull request.
+- Found a bug or have a suggestion? Open an
+  [issue](https://github.com/Jajanoce/bubble-control/issues).
+- Want to ask a question or discuss an idea? Start a thread in
+  [Discussions](https://github.com/Jajanoce/bubble-control/discussions).
+- Problems with the Modora desktop app itself belong in
+  [Modora](https://github.com/Jajanoce/modora).
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). For security issues, see
+[SECURITY.md](SECURITY.md).
+
 ## Licence
 
 AGPL-3.0-or-later. See [LICENSE](LICENSE) and [ATTRIBUTION.md](ATTRIBUTION.md).
