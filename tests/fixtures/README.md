@@ -1,7 +1,7 @@
 # Manifest fixtures
 
 These four JSON files are copies of the manifests used to exercise the Bubble
-Control example package against the Utsuwa Mod Host. They are inputs, not packages
+Control example package against the Modora Mod Host. They are inputs, not packages
 to install: none of them is referenced by `SHA256SUMS`, and none of them is bundled,
 validated or tested by `tests/package-validate.sh`.
 
